@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes" ?>
+<CodeBlocks_project_file>
+	<FileVersion major="1" minor="6" />
+	<Project>
+		<Option title="SFML-Project-Template" />
+		<Option pch_mode="2" />
+		<Option compiler="gcc" />
+		<Build>
+			<Target title="Debug">
+				<Option output="bin/Debug/SFML-Project-Template" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Debug/" />
+				<Option type="1" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-g" />
+				</Compiler>
+				<Linker>
+					<Add library="sfml-graphics-d" />
+					<Add library="sfml-window-d" />
+					<Add library="sfml-system-d" />
+				</Linker>
+			</Target>
+			<Target title="Release">
+				<Option output="bin/Release/SFML-Project-Template" prefix_auto="1" extension_auto="1" />
+				<Option object_output="obj/Release/" />
+				<Option type="0" />
+				<Option compiler="gcc" />
+				<Compiler>
+					<Add option="-O2" />
+				</Compiler>
+				<Linker>
+					<Add option="-s" />
+					<Add library="sfml-graphics" />
+					<Add library="sfml-window" />
+					<Add library="sfml-system" />
+				</Linker>
+			</Target>
+		</Build>
+		<Compiler>
+			<Add option="-Wall" />
+			<Add directory="Libs/SFML-2.5.1/include" />
+		</Compiler>
+		<Linker>
+			<Add library="mingw32" />
+			<Add library="user32" />
+			<Add library="gdi32" />
+			<Add library="winmm" />
+			<Add library="dxguid" />
+			<Add directory="Libs/SFML-2.5.1/lib" />
+		</Linker>
+		<Unit filename="engine/assets/arrow.h" />
+		<Unit filename="engine/assets/background.h" />
+		<Unit filename="engine/assets/font.h" />
+		<Unit filename="engine/assets/hovered.h" />
+		<Unit filename="engine/assets/icon.h" />
+		<Unit filename="engine/assets/life.h" />
+		<Unit filename="engine/assets/logo.h" />
+		<Unit filename="engine/assets/normal.h" />
+		<Unit filename="engine/assets/pressed.h" />
+		<Unit filename="engine/engine.h" />
+		<Unit filename="engine/gui/components/button.h" />
+		<Unit filename="engine/gui/components/image.h" />
+		<Unit filename="engine/gui/components/text.h" />
+		<Unit filename="engine/gui/game_hud.h" />
+		<Unit filename="engine/gui/screen.h" />
+		<Unit filename="engine/scripts/logic_script.h" />
+		<Unit filename="engine/utils/counter.h" />
+		<Unit filename="game/assets/objects.h" />
+		<Unit filename="game/assets/pickup.h" />
+		<Unit filename="game/assets/player.h" />
+		<Unit filename="game/game.h" />
+		<Unit filename="game/map/map.h" />
+		<Unit filename="game/map/objects/game_object.h" />
+		<Unit filename="game/map/objects/pickup.h" />
+		<Unit filename="game/map/players/player.h" />
+		<Unit filename="main.cpp" />
+		<Extensions>
+			<lib_finder disable_auto="1" />
+		</Extensions>
+	</Project>
+</CodeBlocks_project_file>
